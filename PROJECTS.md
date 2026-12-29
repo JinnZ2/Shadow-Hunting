@@ -18,6 +18,12 @@ Translates geometric patterns discovered by Shadow Hunting into optimized binary
 
 **Use case:** After detecting phi-ratio patterns in data, the Bridge can compile those geometric relationships into hardware-optimized binary for real-time applications.
 
+### Rosetta-Shape-Core
+**Relation:** missing terms and the edges where relations stop holding (PROPOSED, 2026-12-29)
+**Repo:** https://github.com/JinnZ2/Rosetta-Shape-Core
+
+See [ROSETTA_LINK.md](ROSETTA_LINK.md) for what each side holds, what code carries today, and what is still open.
+
 ### Logic-Ferret
 **Relation:** scope_clarification (import)
 **Repo:** https://github.com/JinnZ2/Logic-Ferret
