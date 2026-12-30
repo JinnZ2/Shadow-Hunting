@@ -533,6 +533,10 @@ CC0-1.0 - Use freely, build on it, commercialize it.
 **The shadows are everywhere. Start hunting.**
 
 
+## Link back to Rosetta-Shape-Core
+
+[How this repo connects to Rosetta-Shape-Core](ROSETTA_LINK.md). PROPOSED, 2026-12-29.
+
 <!-- independent-audit-project-v0.1 -->
 ## Independent audit project
 
